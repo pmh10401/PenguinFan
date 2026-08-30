@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+    "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+  <dict>
+    <key>Label</key>
+    <string>com.m2max.fancontroller</string>
+    <key>ProgramArguments</key>
+    <array>
+      <string>/usr/bin/python3</string>
+      <string>/Users/mac/Documents/Man fan controler/fan_controller.py</string>
+      <string>--interval</string>
+      <string>5</string>
+      <string>--auto-temp</string>
+      <string>55</string>
+      <string>--max-temp</string>
+      <string>90</string>
+      <string>--emergency-temp</string>
+      <string>100</string>
+      <string>--min-rpm</string>
+      <string>1800</string>
+      <string>--max-rpm</string>
+      <string>6200</string>
+    </array>
+    <key>RunAtLoad</key>
+    <true/>
+    <key>KeepAlive</key>
+    <true/>
+    <key>StandardErrorPath</key>
+    <string>/tmp/fan_controller.err.log</string>
+    <key>StandardOutPath</key>
+    <string>/tmp/fan_controller.out.log</string>
+  </dict>
+</plist>
+
